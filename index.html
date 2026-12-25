@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#100d1d"><meta name="description" content="VAYLO connects talent with real opportunities. Showcase your work, discover talent and apply for paid gigs."><meta property="og:title" content="VAYLO — Talent meets opportunity"><meta property="og:description" content="Showcase your work, discover talent and apply for paid gigs."><meta property="og:type" content="website"><meta property="og:url" content="https://yzkhid.github.io/VAYLO-/"><meta name="twitter:card" content="summary"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%239560ef%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-size=%2236%22 font-family=%22Arial%22 font-weight=%22900%22 text-anchor=%22middle%22 fill=%22white%22%3EV%3C/text%3E%3C/svg%3E"><title>VAYLO — Talent meets opportunity</title>
+<style>
+:root{--bg:#0e0b17;--panel:#191426;--panel2:#211a31;--purple:#9560ef;--lav:#d6c0ff;--text:#f8f5ff;--muted:#aaa1bb;--line:#342a46;--green:#8ce0b0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:480px;margin:auto;min-height:100dvh;padding-bottom:80px;background:linear-gradient(180deg,#120e1e,#0e0b17 45%)}header{position:sticky;top:0;z-index:5;background:#100d1deF;backdrop-filter:blur(14px);padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:2px;font-size:22px;color:var(--lav)}.tag{font-size:10px;color:var(--muted);letter-spacing:1px}.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#9a62f0,#45316e);display:grid;place-items:center;font-weight:800}.page{padding:18px}.welcome h1{font-size:25px;line-height:1.15;margin:0 0 7px}.welcome p{color:var(--muted);margin:0 0 18px}.search{width:100%;padding:13px 14px;background:var(--panel);border:1px solid var(--line);border-radius:13px;color:white;margin:5px 0 17px}.chips{display:flex;gap:8px;overflow:auto;padding-bottom:5px}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 12px;border-radius:30px}.chip.active{background:#38245a;color:#eadfff;border-color:#8653d2}.section{display:flex;align-items:center;justify-content:space-between;margin:20px 0 11px}.section h2{font-size:17px;margin:0}.muted{color:var(--muted);font-size:12px}.talent{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;margin-bottom:15px}.cover{height:190px;background:linear-gradient(135deg,#503177,#1c1630);display:grid;place-items:center;font-size:58px;position:relative}.cover .m{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.cover.hasmedia small{top:10px;bottom:auto}.cover small{z-index:1;position:absolute;bottom:10px;left:12px;background:#0e0b17c9;padding:5px 9px;border-radius:20px;font-size:11px}.talentbody{padding:13px}.row{display:flex;align-items:center;gap:10px}.grow{flex:1}.name{font-weight:750}.verified{color:#a98aff}.pill{font-size:11px;background:#2c2140;color:#d9c7ff;padding:5px 8px;border-radius:20px}.talentbody p{margin:7px 0;color:var(--muted);font-size:13px}.actions{display:flex;gap:9px;margin-top:12px}.btn{border:0;border-radius:11px;padding:11px 14px;background:var(--purple);color:white;font-weight:700}.btn.secondary{background:#2a2238;border:1px solid var(--line);color:#eee5ff}.btn.full{width:100%}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);display:flex;justify-content:space-around;background:#171222f5;border-top:1px solid var(--line);padding:10px 5px max(10px,env(safe-area-inset-bottom));z-index:8}.nav button{background:none;border:0;color:var(--muted);font-size:11px;display:grid;gap:3px;justify-items:center}.nav button.active{color:var(--lav)}.nav b{font-size:19px}.panel{background:var(--panel);border:1px solid var(--line);padding:15px;border-radius:15px;margin:12px 0}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:var(--muted)}.field input,.field select,.field textarea{width:100%;background:#100d1b;color:white;border:1px solid var(--line);padding:12px;border-radius:10px}.empty{text-align:center;padding:35px 15px;color:var(--muted)}.hidden{display:none!important}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{background:var(--panel2);padding:13px 8px;border-radius:12px;text-align:center}.stat strong{display:block;font-size:20px}.stat span{font-size:10px;color:var(--muted)}.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#302346;border:1px solid #7654a7;padding:10px 15px;border-radius:20px;z-index:20;display:none;max-width:90%;text-align:center}.note{font-size:11px;color:var(--muted);line-height:1.5}.hero{background:radial-gradient(circle at 80% 20%,#6841a0,#201632 55%,#171122);border-radius:17px;padding:20px;margin:15px 0}.hero h2{font-size:22px;margin:0 0 7px}.hero p{color:#d5c9e8;font-size:13px;margin:0 0 14px}
+
+.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.report-btn{background:transparent;border:1px solid #554568;color:#cbb9e8;border-radius:9px;padding:8px 11px;font-size:12px}
+#reportDialog{width:min(440px,calc(100% - 28px));border:1px solid var(--line);border-radius:17px;background:var(--panel);color:var(--text);padding:18px}
+#reportDialog::backdrop{background:#080610c9;backdrop-filter:blur(3px)}
+#reportDialog .field select,#reportDialog .field textarea{width:100%;background:#100d1b;color:white;border:1px solid var(--line);padding:12px;border-radius:10px}
+.admin-report{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0;background:var(--panel2)}
+.admin-report .meta{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.verified{display:inline-grid;place-items:center;width:17px;height:17px;margin-left:7px;border-radius:50%;background:linear-gradient(135deg,#c79bff,#8a4dff 60%,#6a2fe0);vertical-align:middle;flex:0 0 auto;box-shadow:0 0 0 2px #0e0b17,0 2px 8px #8a4dff88}.verified::before{content:"✓";color:#fff;font-size:11px;font-weight:900;line-height:1}
+.nav button.unread{position:relative}.nav button.unread::after{content:"";position:absolute;top:8px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 2px #0e0b17}
+.nav button.unread-apps{position:relative}.nav button.unread-apps::after{content:"";position:absolute;top:8px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 2px #0e0b17}
+/* polish */html{-webkit-text-size-adjust:100%}body{letter-spacing:.01em;-webkit-font-smoothing:antialiased}button{transition:transform .12s ease,background .18s ease,border-color .18s ease,opacity .18s ease}button:active{transform:scale(.98)}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--lav);outline-offset:2px}input,select,textarea{transition:border-color .18s ease,box-shadow .18s ease}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px #9560ef33}.panel{transition:border-color .2s ease}.panel h3{letter-spacing:.2px}.muted{line-height:1.5}.empty{padding:22px 16px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}a{color:var(--lav)}::selection{background:#9560ef55}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+article .btn,article .report-btn{padding:9px 14px;font-size:14px;line-height:1.2;margin:4px 6px 4px 0;border-radius:10px}article .btn{font-weight:700}
+#jobs .btn,#jobs .report-btn{padding:9px 14px;font-size:14px;line-height:1.2;margin:4px 6px 4px 0;border-radius:10px}
+/* profile as a settings list */#profile div.panel{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:20px 2px}#profile div.panel:last-of-type{border-bottom:0}#profile div.panel h3{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);font-weight:700;margin:0 0 12px}#profile div.panel .note,#profile div.panel .muted{font-size:13px;margin:0 0 10px}#profile .btn.secondary.full{display:flex;justify-content:space-between;align-items:center;width:100%;background:transparent;border:0;border-radius:0;padding:15px 2px;color:var(--text);font-weight:600;text-align:left;border-top:1px solid var(--line)}#profile .btn.secondary.full::after{content:"›";color:var(--muted);font-size:22px;line-height:1;margin-left:12px}#profile .btn.secondary.full:hover{background:#ffffff08}#profile .row{padding:12px 2px;border-bottom:1px solid var(--line)}
+#profile .row .btn.secondary{background:transparent;border:0;padding:6px 2px;color:var(--lav);font-weight:700;min-width:0}#profile .row .btn.secondary:hover{background:transparent;color:var(--text)}
+.talent{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;cursor:pointer}.talent:hover{transform:translateY(-2px);border-color:#9560ef66;box-shadow:0 10px 30px #0008}#detail h1{letter-spacing:-.2px}
+/* opportunities as cards, matching talent cards */#jobs{display:grid;gap:14px}#jobs>.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}#jobs>.panel:hover{transform:translateY(-2px);border-color:#9560ef66;box-shadow:0 10px 30px #0008}#jobs>.panel h3{font-size:17px;line-height:1.3;margin:12px 0 4px;letter-spacing:-.1px}#jobs>.panel .muted{font-size:13px;margin:0 0 10px}#jobs>.panel p{color:var(--muted);line-height:1.55;margin:0 0 14px}#jobs .pill{display:inline-block;font-size:11px;letter-spacing:.4px;text-transform:uppercase}
+#headAvatar{overflow:hidden;padding:0}#headAvatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.biz-link{cursor:pointer;text-decoration:underline;text-decoration-color:#9560ef88;text-underline-offset:3px}.biz-link:hover{color:var(--lav)}
+.mini-av{width:28px;height:28px;flex:0 0 28px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#9a62f0,#45316e);font-size:12px;font-weight:800;color:#fff}.mini-av img{width:100%;height:100%;object-fit:cover;display:block}
+/* opportunity detail page */#detail .opp-head{margin-bottom:18px}#detail .opp-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}#detail .opp-title{font-size:26px;line-height:1.2;letter-spacing:-.3px;margin:0 0 10px;font-weight:800}#detail .opp-meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;flex-wrap:wrap}#detail .opp-meta .mini-av{width:26px;height:26px;flex:0 0 26px}#detail .opp-sep{opacity:.6}#detail .opp-body{border-radius:18px;padding:20px}#detail .opp-body p{color:var(--text);opacity:.92;line-height:1.65;white-space:pre-line}#detail #applyArea .panel{border-radius:18px;padding:20px}#detail #applyArea textarea{min-height:130px}#detail .btn.secondary.full{margin-top:6px}
+.like-btn.liked{color:#ff6b9a;border-color:#ff6b9a66}
+.badge-wrap,#badgeList{display:flex;flex-wrap:wrap;gap:8px}.badge{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;background:#ffffff0d;color:var(--muted);border:1px solid var(--line)}.badge.earned{background:linear-gradient(135deg,#9560ef33,#7c4dff22);color:var(--text);border-color:#9560ef66}
+.winner-banner{display:flex;align-items:center;gap:14px;padding:16px 18px;margin:0 0 18px;border-radius:18px;background:linear-gradient(135deg,#f5c96a33,#9560ef33);border:1px solid #f5c96a66}.winner-banner .wb-av{width:54px;height:54px;flex:0 0 54px}.winner-banner .wb-av img{width:100%;height:100%;object-fit:cover}.winner-banner .wb-k{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#f5c96a;font-weight:700;margin-bottom:2px}.winner-banner .wb-n{font-size:18px}
+.notif.new{border-left:3px solid #ff4d6d;padding-left:10px}.nav button.unread-notif{position:relative}.nav button.unread-notif::after{content:"";position:absolute;top:8px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 2px #0e0b17}
+</style></head>
+<body><div class="app"><header><div><div class="logo">VAYLO</div><div class="tag">DISCOVER · CONNECT · RISE</div></div><div class="avatar" id="headAvatar">V</div></header>
+<main class="page">
+<section id="home" class="screen"><div class="welcome"><h1>Talent deserves to be discovered.</h1><p>Find exceptional people. Get seen. Connect to opportunities.</p></div><input class="search" id="search" placeholder="Search talent, skills or city…"><div class="chips" id="chips"><button class="chip active" data-cat="All">For you</button><button class="chip" data-cat="Music">Music</button><button class="chip" data-cat="Dance">Dance</button><button class="chip" data-cat="Comedy">Comedy</button><button class="chip" data-cat="Acting">Acting</button><button class="chip" data-cat="Fashion">Fashion</button></div><div class="hero"><h2>Your next opportunity starts here.</h2><p>Show the world what you can do. Let the right people find you.</p><button class="btn" onclick="show('upload')">Showcase your talent</button></div><div class="section"><h2>Discover talent</h2><span class="muted">Community picks</span></div><div id="feed"></div></section>
+<section id="discover" class="screen hidden"><div class="welcome"><h1>Discover people</h1><p>Find talent by category, skill or location.</p></div><input class="search" id="discoverSearch" oninput="render()" placeholder="Try singer, dancer, Port Harcourt…"><label class="muted" style="display:flex;gap:8px;align-items:center;margin-bottom:10px;cursor:pointer"><input type="checkbox" id="dAvail" onchange="render()" style="width:16px;height:16px;accent-color:#2ecc8a"> Available now only</label><select id="dcity" class="search" onchange="render()" style="margin-bottom:10px"><option value="">All cities</option></select><button class="btn secondary full" onclick="surpriseMe()" style="margin-bottom:10px">✨ Surprise me</button><select id="dsort" class="search" onchange="render()" style="margin-bottom:10px"><option value="new">Sort: Newest</option><option value="verified">Sort: Verified first</option><option value="name">Sort: Name A–Z</option></select><div class="chips" id="dchips"><button class="chip active" data-cat="All">For you</button><button class="chip" data-cat="Music">Music</button><button class="chip" data-cat="Dance">Dance</button><button class="chip" data-cat="Comedy">Comedy</button><button class="chip" data-cat="Acting">Acting</button><button class="chip" data-cat="Fashion">Fashion</button></div><div id="discoverFeed"></div></section>
+<section id="opportunities" class="screen hidden"><div class="welcome"><h1>Opportunities</h1><p>Find work, bookings, sponsorships and collaborations.</p></div><div class="panel"><span class="pill">FOR BUSINESSES</span><h3>Looking for talent?</h3><p class="muted">Post an opportunity and connect with people who have the skills you need.</p><button class="btn full" onclick="show('post')">Post an opportunity</button></div><select id="jobCat" class="search" onchange="render()" style="margin-bottom:10px"><option value="All">All categories</option><option value="Music">Music</option><option value="Dance">Dance</option><option value="Comedy">Comedy</option><option value="Acting">Acting</option><option value="Fashion">Fashion</option><option value="Art">Art</option><option value="Sports">Sports</option><option value="Other">Other</option></select><input class="search" id="jobSearch" oninput="render()" placeholder="Search by title, category or location…"><div id="jobs"></div></section>
+<section id="upload" class="screen hidden"><div class="welcome"><h1>Showcase your talent</h1><p>Your name, category, city and description will be visible to anyone using VAYLO.</p></div><form id="talentForm" class="panel"><div class="field"><label>Your name or stage name</label><input name="name" required placeholder="e.g. Ada the Singer"></div><div class="field"><label>Talent category</label><select name="category"><option>Music</option><option>Dance</option><option>Comedy</option><option>Acting</option><option>Fashion</option><option>Art</option><option>Sports</option><option>Other</option></select></div><div class="field"><label>City</label><input name="city" required placeholder="e.g. Port Harcourt"></div><div class="field"><label>Describe your talent</label><textarea name="bio" rows="3" placeholder="Tell opportunity seekers what you do…"></textarea></div><div class="field"><label>Profile photo (optional, JPG, PNG or WebP, up to 3 MB)</label><input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></div><button class="btn full">Save my talent profile</button></form><div id="mediaPanel" class="panel hidden"><h3>Photos and videos</h3><form id="mediaForm"><div class="field"><label>Photo (up to 5 MB) or video (up to 25 MB)</label><input type="file" name="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" required></div><div class="field"><label>Caption (optional)</label><input name="caption" maxlength="140"></div><button class="btn full">Upload</button></form><p class="note" id="mediaMsg" role="status"></p><div id="myMedia"></div></div><p class="note">Do not enter private or sensitive information. Uploads appear publicly after they are approved.</p></section>
+<section id="post" class="screen hidden"><div class="welcome"><h1>Post an opportunity</h1><p>Tell talented people what you are looking for.</p></div><form id="jobForm" class="panel"><div class="field"><label>Opportunity title</label><input name="title" required placeholder="e.g. Vocalist for live event"></div><div class="field"><label>Talent category</label><select name="category"><option>Music</option><option>Dance</option><option>Comedy</option><option>Acting</option><option>Fashion</option><option>Art</option><option>Sports</option><option>Other</option></select></div><div class="field"><label>Location / remote</label><input name="location" required placeholder="e.g. Lagos or Remote"></div><div class="field"><label>Post type</label><select name="kind"><option value="job">Job or booking</option><option value="competition">Competition</option></select></div><div class="field"><label>Apply by (optional)</label><input type="date" name="deadline"></div><div class="field"><label>Details and compensation</label><textarea name="details" rows="4" placeholder="Describe the work, requirements, pay and deadline"></textarea></div><button class="btn full">Post opportunity</button></form></section>
+<section id="detail" class="screen hidden"></section><section id="chat" class="screen hidden"></section><section id="profile" class="screen hidden"><div class="welcome"><h1>Your account</h1><p id="profileIntro">Your talent journey in one place.</p></div><div class="panel"><div class="row"><div class="avatar" style="width:54px;height:54px">V</div><div><div class="name" id="profileName">Guest member</div><div class="muted" id="profileRole">Community member</div></div></div><div class="statgrid" style="margin-top:17px"><div class="stat"><strong id="talentCount">0</strong><span>Profiles</span></div><div class="stat"><strong id="jobCount">0</strong><span>Opportunities</span></div><div class="stat"><strong>0</strong><span>Connections</span></div></div></div><form id="authForm" class="panel"><h3 id="authTitle">Create your account</h3><div class="field signup"><label>Your name</label><input name="displayName" autocomplete="name" required></div><div class="field signup"><label>Account type</label><select name="accountType"><option value="talent">Talent</option><option value="business">Business</option></select></div><div class="field"><label>Email</label><input name="email" type="email" autocomplete="email" required></div><div class="field"><label>Password (at least 8 characters)</label><input name="password" type="password" minlength="8" autocomplete="new-password" required></div><label style="display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;margin:-4px 0 14px;cursor:pointer"><input type="checkbox" id="showPw" style="width:16px;height:16px;accent-color:#9560ef"> Show password</label><button class="btn full" id="authBtn">Sign up</button><p><button type="button" class="btn secondary full" id="authSwitch">I already have an account</button></p><p><button type="button" class="btn secondary full hidden" id="forgot">Forgot password?</button></p><p class="note" id="authMsg" role="status"></p></form><button class="btn secondary full hidden" id="logout">Log out</button><div id="followPanel" class="panel hidden"><h3>Following</h3><div id="followList"></div></div><div id="availPanel" class="panel hidden"><h3>Availability</h3><label class="row" style="cursor:pointer;justify-content:space-between;align-items:center"><span>I am available for work now</span><input type="checkbox" id="availToggle" style="width:20px;height:20px;accent-color:#2ecc8a"></label><p class="note" style="margin-top:8px">When on, an Available now label shows on your card and profile, and businesses can filter for available talent.</p></div><div id="notifPanel" class="panel hidden"><h3>Notifications</h3><div id="notifList"></div><button class="btn secondary full" id="notifRead" style="margin-top:12px">Mark all as read</button></div><div id="savedPanel" class="panel hidden"><h3>Saved opportunities</h3><div id="savedList"></div></div><div id="badgePanel" class="panel hidden"><h3>Achievements</h3><div id="badgeList"></div></div><div id="picPanel" class="panel hidden"><h3>Profile picture</h3><div style="display:flex;gap:14px;align-items:center"><div id="picPreview" style="width:76px;height:76px;flex:0 0 76px;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,#9a62f0,#45316e);display:grid;place-items:center;font-weight:800;font-size:26px">V</div><div style="flex:1;min-width:0"><input type="file" id="picFile" accept="image/jpeg,image/png,image/webp" style="font-size:13px;max-width:100%"><p class="note" style="margin:8px 0 0">JPG, PNG or WebP, up to 3 MB. Other people can tap your picture to view it.</p></div></div><button class="btn full" id="picSave" style="margin-top:14px">Save picture</button></div><div id="startPanel" class="panel hidden"><h3>Getting started</h3><div id="startList"></div></div><div id="appliedPanel" class="panel hidden"><h3>My applications</h3><div id="appliedList"></div><button class="btn secondary full" id="appliedRefresh">Refresh</button></div><div id="postsPanel" class="panel hidden"><h3>My posts</h3><p class="note">Close a post to hide it from talent. Reopen it at any time.</p><div id="postsList"></div></div><div id="deletePanel" class="panel hidden"><h3>Delete my account</h3><p class="note">To delete your account, email us from the address you signed up with. We will remove your profile, messages, applications and uploads, and confirm once it is done.</p><a class="btn secondary full" href="mailto:yzkhid@gmail.com?subject=Delete%20my%20VAYLO%20account">Email to delete my account</a></div><div id="blockPanel" class="panel hidden"><h3>Blocked people</h3><p class="note">You will not see their profiles or be able to message them. They are not told.</p><div id="blockList"></div></div><div id="inbox" class="panel hidden"><h3>Messages</h3><div id="inboxList"></div><button class="btn secondary full" id="inboxRefresh">Refresh</button></div><form id="newPass" class="panel hidden"><div class="field"><label>New password (at least 8 characters)</label><input name="password" type="password" minlength="8" autocomplete="new-password" required></div><button class="btn full">Save new password</button></form><div id="adminPanel" class="panel hidden"><h3>Admin: uploads to review</h3><div id="adminList"></div><button class="btn secondary full" id="adminRefresh">Refresh</button></div>
+<div id="verifyPanel" class="panel hidden"><h3>Admin: verify profiles</h3><p class="note">Search by display name, then verify or remove the badge.</p><button class="btn secondary full" onclick="downloadBackup()">Download backup (JSON)</button><p class="note">Includes profiles, opportunities, applications, upload records and reports. Messages and the media files themselves are not included.</p><input class="search" id="verifySearch" placeholder="Search display name…"><div id="verifyList"></div></div><div id="adminReportsPanel" class="panel hidden"><h3>Admin: user reports</h3><p class="note">Private moderation queue. Only VAYLO administrators can view reports.</p><div id="adminReportsList"></div><button class="btn secondary full" id="adminReportsRefresh">Refresh reports</button></div><div class="panel"><h3>Community guidelines</h3><p>VAYLO is for talent and businesses who want to meet honestly. Please:</p><p>• Use your real name or stage name, and describe your work accurately.<br>• Post only jobs that are genuine, with clear pay and terms. Do not ask for money to apply.<br>• Upload only photos and videos you have the right to share. No nudity, violence, hate or harassment.<br>• Treat others with respect in messages and applications.</p><p><b>If something breaks the rules:</b> use <b>Report</b> on a profile, job, media or message. Reports are reviewed by VAYLO administrators. We may remove content, remove a verified badge, or suspend an account. Blocking hides someone from your own view.</p><p class="muted">Scam or harmful content can be reported at any time. For urgent safety concerns, contact local emergency services first.</p></div><div class="panel"><h3>Privacy</h3><p><b>Public:</b> your display name and, if you add them, your talent category, city, bio and profile photo. Your profile photo is visible as soon as you save it. Approved photos and videos are public too. Job posts are public.</p><p><b>Private to the people involved:</b> applications and messages can be read by you, the other person and the VAYLO administrator. Reports are kept for moderation. Blocking only hides a person from your own view and stops messages between you; it does not delete anything.</p><p><b>Set by VAYLO:</b> verified badges and account suspensions are decided by administrators. Your login email is not shown on your profile.</p><p class="muted">Data is stored with Supabase and the site is hosted by GitHub Pages. To have your account or data deleted, or to ask a privacy question, email yzkhid@gmail.com.</p></div></section>
+</main><nav class="nav"><button class="active" data-screen="home"><b>⌂</b>Home</button><button data-screen="discover"><b>⌕</b>Discover</button><button data-screen="upload"><b>＋</b>Showcase</button><button data-screen="opportunities"><b>◇</b>Opportunities</button><button data-screen="profile"><b>○</b>Profile</button></nav><dialog id="reportDialog">
+  <form id="reportForm">
+    <h3 style="margin-top:0">Report to VAYLO</h3>
+    <p class="note">Reports are sent privately to the moderation team.</p>
+    <div class="field"><label for="reportReason">Reason</label><select id="reportReason" name="reason" required>
+      <option value="">Choose a reason</option>
+      <option value="fraud_or_scam">Fraud or scam</option>
+      <option value="fake_account">Fake account</option>
+      <option value="harassment_or_bullying">Harassment or bullying</option>
+      <option value="inappropriate_content">Inappropriate content</option>
+      <option value="fake_job_opportunity">Fake job opportunity</option>
+      <option value="stolen_content">Stolen content</option>
+      <option value="other">Other</option>
+    </select></div>
+    <div class="field"><label for="reportDetails">Additional details (optional)</label><textarea id="reportDetails" name="details" rows="4" maxlength="2000" placeholder="Tell us what happened…"></textarea></div>
+    <div class="report-actions"><button class="btn" type="submit">Submit report</button><button class="btn secondary" type="button" id="cancelReport">Cancel</button></div>
+    <p class="note" id="reportMessage" role="status"></p>
+  </form>
+</dialog><div class="toast" id="toast"></div></div>
+<script>
+const demo=[];let talents=[],jobs=[];let activeCat='All';
+function card(t){return `<article class="talent" data-person="${esc(t.id||'')}"><div class="cover${t.media?' hasmedia':''}">${t.media?(t.media.type==='video'?`<video class="m" src="${esc(t.media.url)}#t=0.1" controls playsinline preload="metadata"></video>`:`<img class="m" src="${esc(t.media.url)}" loading="lazy" alt="">`):(t.emoji||'✨')}<small>${esc(t.category)}</small></div><div class="talentbody"><div class="row"><div class="name">${esc(t.name)} ${t.verified?'<span class="verified" title="Verified by VAYLO" aria-label="Verified"></span>':''}${(window.availableSet||new Set()).has(t.id)?' <span class="pill" style="background:#2ecc8a22;color:#2ecc8a">Available now</span>':''}</div><div class="grow"></div><span class="pill">${esc(t.tag||'Talent')}</span></div><p>${esc(t.city)} · ${esc(t.bio||'Talent profile')}</p>${t.id&&t.id!==window.meId?`<button class="btn" onclick="msgUser('${t.id}')">Message</button>`:''}${t.id&&t.id!==window.meId?`<button class="report-btn" onclick="reportTarget('talent_profile','${t.id}')">Report profile</button>`:''}${t.id&&t.id!==window.meId&&t.media?.id?`<button class="report-btn" onclick="reportTarget('video','${t.media.id}')">Report media</button>`:''}${t.id&&t.id!==window.meId?`<button class="report-btn" data-comment-open="${esc(t.id)}">Comment</button>`:''}${t.id&&t.id!==window.meId?`<button class="report-btn like-btn${((window.myLikes||new Set()).has(t.id))?' liked':''}" data-like="${esc(t.id)}">${((window.myLikes||new Set()).has(t.id))?'♥':'♡'} ${(window.likeCounts||{})[t.id]||0}</button>`:''}<button class="report-btn" data-share="${esc(t.name)}">Share</button>${t.id&&t.id!==window.meId?`<button class="report-btn" onclick="blockUser('${t.id}')">Block</button>`:''}</div></article>`}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.cat===activeCat));let q=(document.getElementById('search')?.value||'').toLowerCase();let filtered=talents.filter(t=>(activeCat==='All'||t.category===activeCat)&&[t.name,t.category,t.city,t.bio].join(' ').toLowerCase().includes(q));document.getElementById('feed').innerHTML=filtered.map(card).join('')||'<div class="empty">No matches yet. Try another search.</div>';let dq=(document.getElementById('discoverSearch')?.value||'').toLowerCase();document.getElementById('discoverFeed').innerHTML=((list)=>{const m=document.getElementById('dsort')?.value;const L=[...list];if(m==='verified')L.sort((a,b)=>(b.verified?1:0)-(a.verified?1:0));if(m==='name')L.sort((a,b)=>String(a.name).localeCompare(String(b.name)));return L})(talents).filter(t=>(activeCat==='All'||t.category===activeCat)&&(!document.getElementById('dcity')?.value||(t.city||'').trim()===document.getElementById('dcity').value)&&(!document.getElementById('dAvail')?.checked||(window.availableSet||new Set()).has(t.id))&&[t.name,t.category,t.city,t.bio].join(' ').toLowerCase().includes(dq)).map(card).join('');const shownJobs=jobs.filter(j=>[j.title,j.category,j.location,j.details,j.company].join(' ').toLowerCase().includes((document.getElementById('jobSearch')?.value||'').toLowerCase())&&(!document.getElementById('jobCat')||document.getElementById('jobCat').value==='All'||j.category===document.getElementById('jobCat').value));document.getElementById('jobs').innerHTML=!shownJobs.length?'<div class="empty">'+(jobs.length?'No matching opportunities. Try another search.':'No opportunities yet.')+'</div>':shownJobs.map(j=>`<div class="panel"><span class="pill">${esc(j.category)}</span>${j.promoted?' <span class="pill" style="background:#9560ef;color:#fff">Promoted</span>':''}${j.kind==='competition'?' <span class="pill">Competition</span>':''}${j.deadline?` <span class="pill">Apply by ${esc(new Date(j.deadline+"T00:00").toLocaleDateString())}</span>`:''}${window.countdownHtml?window.countdownHtml(j):''}<h3>${esc(j.title)}</h3><div class="muted biz-link" data-business="${esc(j.business_id||'')}" style="display:flex;align-items:center;gap:8px"><span class="mini-av">${j.avatar?`<img src="${esc(j.avatar)}" alt="">`:esc((j.company||'B')[0].toUpperCase())}</span><span>${esc(j.company)}${j.id?'':' (Sample)'} · ${esc(j.location)}</span></div><p>${esc(j.details)}</p><button class="btn secondary" onclick="${j.id?`openJob('${j.id}')`:`toast('This is a sample, so you cannot apply.')`}">View opportunity</button> ${j.id?`<button class="report-btn${((window.savedSet||new Set()).has(j.id))?' liked':''}" data-save="${esc(j.id)}">${((window.savedSet||new Set()).has(j.id))?'✓ Saved':'♡ Save'}</button>`:''}<button class="report-btn" data-share="${esc(j.title)}">Share</button>${j.id?` <button class="report-btn" onclick="reportTarget('opportunity','${j.id}')">Report opportunity</button>`:''}${j.id&&window.meId&&j.business_id===window.meId?` <button class="report-btn" onclick="editJob('${j.id}')">Edit my post</button> <button class="report-btn" onclick="closeJob('${j.id}')">Remove my post</button>`:''}</div>`).join('');}
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.screen===id));window.scrollTo(0,0)}function toast(m){let el=document.getElementById('toast');el.textContent=m;el.style.display='block';setTimeout(()=>el.style.display='none',2600)}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.screen)));document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeCat=b.dataset.cat;render()}));document.getElementById('search').addEventListener('input',render);document.getElementById('discoverSearch').addEventListener('input',render);
+render();</script><script type="module">
+const $=id=>document.getElementById(id), form=$('authForm'), msg=$('authMsg');
+let api, me, isSignup=true;
+const icons={Music:'🎤',Dance:'💃',Comedy:'🎭',Acting:'🎬',Fashion:'👗',Art:'🎨',Sports:'⚽'};
+async function loadTalent(){loadAvailability();loadLikes();loadFollows();loadSaves();loadNotifications();document.getElementById('feed').innerHTML='<div class="empty">Loading talent…</div>';const {data,error}=await api.getPublicTalent();if(error){document.getElementById('feed').innerHTML='<div class="empty">Could not load talent. Please try again.</div>';return toast(error.message)}
+const real=data.filter(p=>p.talent_categories?.length).map(p=>({id:p.id,name:p.display_name,city:p.city,bio:p.bio,avatar:p.avatar_url,verified:p.verified,category:p.talent_categories[0],emoji:icons[p.talent_categories[0]]||'✨',tag:'Member'}));
+const {data:md}=await api.supabase.from('talent_media').select('owner_id,storage_path,media_type').eq('moderation_status','approved').order('created_at',{ascending:false});const mm={};
+(md||[]).forEach(m=>{if(!mm[m.owner_id])mm[m.owner_id]={id:m.id,type:m.media_type,url:api.supabase.storage.from('talent-media').getPublicUrl(m.storage_path).data.publicUrl}});real.forEach(r=>{r.media=mm[r.id]||(r.avatar?{type:'image',url:r.avatar}:undefined)});
+talents=[...real,...demo.map(t=>({...t,tag:'Sample'}))].filter(t=>!myBlocks.has(t.id));$('talentCount').textContent=real.some(t=>t.id===me?.id)?1:0;populateCities();render()}
+function populateCities(){const sel=document.getElementById('dcity');if(!sel)return;const prev=sel.value;
+ const cities=[...new Set(talents.map(t=>(t.city||'').trim()).filter(Boolean))].sort();
+ sel.innerHTML='<option value="">All cities</option>'+cities.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('');
+ if(cities.includes(prev))sel.value=prev}
+const sampleJobs=[...jobs];
+window.availableSet=new Set();
+async function loadAvailability(){if(!api)return;const {data}=await api.supabase.from('profiles').select('id').eq('available',true);
+ window.availableSet=new Set((data||[]).map(p=>p.id));render()}
+async function loadMyAvail(){const t=document.getElementById('availToggle');if(!t||!me)return;
+ const {data}=await api.supabase.from('profiles').select('available').eq('id',me.id).maybeSingle();t.checked=!!data?.available}
+document.getElementById('availToggle')?.addEventListener('change',async e=>{if(!me)return;
+ const {error}=await api.supabase.from('profiles').update({available:e.target.checked}).eq('id',me.id);
+ if(error){e.target.checked=!e.target.checked;return toast(error.message)}
+ toast(e.target.checked?'You are shown as available now.':'Availability turned off.');loadAvailability()});
+async function loadNotifications(){const list=document.getElementById('notifList');if(!list||!api||!me)return;
+ const isBiz=me.user_metadata?.account_type==='business';
+ const [{data:fol},{data:lk},{data:cm},{data:apps}]=await Promise.all([
+  api.supabase.from('follows').select('follower_id,created_at').eq('following_id',me.id).order('created_at',{ascending:false}).limit(20),
+  api.supabase.from('likes').select('liker_id,created_at').eq('talent_id',me.id).order('created_at',{ascending:false}).limit(20),
+  api.supabase.from('comments').select('author_id,created_at').eq('talent_id',me.id).order('created_at',{ascending:false}).limit(20),
+  isBiz?api.supabase.from('applications').select('created_at,talent_id,opportunity_id,opportunities!inner(title,business_id)').eq('opportunities.business_id',me.id).order('created_at',{ascending:false}).limit(20)
+       :api.supabase.from('applications').select('created_at,status,opportunity_id,opportunities(title)').eq('talent_id',me.id).order('created_at',{ascending:false}).limit(20)
+ ]);
+ const items=[];
+ (fol||[]).forEach(r=>items.push({t:r.created_at,actor:r.follower_id,text:'followed you',kind:'person'}));
+ (lk||[]).forEach(r=>items.push({t:r.created_at,actor:r.liker_id,text:'liked your profile',kind:'person'}));
+ (cm||[]).forEach(r=>items.push({t:r.created_at,actor:r.author_id,text:'commented on your profile',kind:'person'}));
+ (apps||[]).forEach(r=>{const title=r.opportunities?.title||'an opportunity';
+  if(isBiz)items.push({t:r.created_at,actor:r.talent_id,text:'applied to '+title,kind:'job',target:r.opportunity_id});
+  else items.push({t:r.created_at,actor:null,text:'Your application to '+title+' is '+((statusLabels[r.status]||r.status).toLowerCase()),kind:'job',target:r.opportunity_id})});
+ const ids=[...new Set(items.filter(i=>i.actor).map(i=>i.actor))];
+ const people={};if(ids.length){const {data:ps}=await api.supabase.from('profiles').select('id,display_name,avatar_url').in('id',ids);(ps||[]).forEach(p=>people[p.id]=p)}
+ items.sort((a,b)=>new Date(b.t)-new Date(a.t));
+ const top=items.slice(0,30);
+ const seen=localStorage.getItem('vaylo_seen_notifs')||'1970-01-01T00:00:00Z';
+ let unread=0;
+ list.innerHTML=top.length?top.map(i=>{const p=i.actor?people[i.actor]:null;const name=p?.display_name||'Someone';
+  const isNew=new Date(i.t)>new Date(seen);if(isNew)unread++;
+  const av=p?.avatar_url?`<img src="${esc(p.avatar_url)}" alt="">`:esc(name[0].toUpperCase());
+  const action=i.kind==='person'&&i.actor?'person|'+i.actor:(i.kind==='job'&&i.target?'job|'+i.target:'');
+  return `<div class="row notif${isNew?' new':''}"${action?` data-notif="${esc(action)}" style="cursor:pointer"`:''}><span class="mini-av">${av}</span><span style="min-width:0;flex:1">${i.actor?`<b>${esc(name)}</b> `:''}${esc(i.text)}<br><span class="muted" style="font-size:12px">${esc(new Date(i.t).toLocaleString())}</span></span>${isNew?'<span class="pill" style="background:#ff4d6d;color:#fff">New</span>':''}</div>`}).join(''):'<p class="muted">No notifications yet.</p>';
+ document.querySelector('.nav button[data-screen="profile"]')?.classList.toggle('unread-notif',unread>0);
+}
+document.getElementById('notifRead')?.addEventListener('click',()=>{localStorage.setItem('vaylo_seen_notifs',new Date().toISOString());loadNotifications()});
+document.addEventListener('click',e=>{const n=e.target.closest('[data-notif]');if(!n)return;const [k,id]=n.dataset.notif.split('|');
+ if(k==='person'){if(talents.find(t=>t.id===id))openPerson(id);else toast('This profile is not visible right now.')}
+ else if(k==='job'){if(jobs.find(j=>j.id===id))openJob(id);else toast('This opportunity is no longer open.')}});
+window.surpriseMe=()=>{const real=talents.filter(t=>t.id&&t.id!==window.meId);
+ if(!real.length)return toast('No talent profiles to explore yet.');
+ const pick=real[Math.floor(Math.random()*real.length)];openPerson(pick.id)};
+window.savedSet=new Set();
+async function loadSaves(){if(!api||!me){window.savedSet=new Set();render();renderSaved();return}
+ const {data}=await api.supabase.from('saves').select('opportunity_id').eq('user_id',me.id);
+ window.savedSet=new Set((data||[]).map(r=>r.opportunity_id));render();renderSaved()}
+function renderSaved(){const box=document.getElementById('savedList');if(!box)return;
+ const list=jobs.filter(j=>j.id&&window.savedSet.has(j.id));
+ box.innerHTML=list.length?list.map(j=>`<div class="row"><span><b>${esc(j.title)}</b><br><span class="muted">${esc(j.company||'')}${j.location?' · '+esc(j.location):''}</span></span><span class="grow"></span><button class="btn secondary" onclick="openJob('${j.id}')">View</button></div>`).join(''):(window.savedSet.size?'<p class="muted">Your saved opportunities are no longer open.</p>':'<p class="muted">Tap Save on any opportunity to keep it here.</p>')}
+window.toggleSave=async id=>{if(!me)return toast('Log in to save opportunities.');
+ const saved=window.savedSet.has(id);
+ const {error}=saved?await api.supabase.from('saves').delete().eq('user_id',me.id).eq('opportunity_id',id):await api.supabase.from('saves').insert({user_id:me.id,opportunity_id:id});
+ if(error)return toast(error.message);
+ toast(saved?'Removed from saved.':'Saved to your profile.');await loadSaves()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;window.toggleSave(b.dataset.save)});
+window.badgesFor=t=>{const lk=(window.likeCounts||{})[t.id]||0,fl=(window.followerCounts||{})[t.id]||0;
+ return [['Verified',!!t.verified],['Profile photo',!!t.avatar],['Described talent',!!t.bio],['Liked by others',lk>0],['Has followers',fl>0]]};
+window.badgesHtml=list=>list.map(([l,e])=>`<span class="badge${e?' earned':''}">${e?'✓':'○'} ${esc(l)}</span>`).join('');
+async function loadMyBadges(){const box=document.getElementById('badgeList');if(!box||!api||!me)return;
+ if(me.user_metadata?.account_type==='business'){
+  const [{data:pr},{data:o}]=await Promise.all([api.supabase.from('profiles').select('avatar_url,verified').eq('id',me.id).maybeSingle(),api.supabase.from('opportunities').select('id').eq('business_id',me.id).limit(1)]);
+  box.innerHTML=window.badgesHtml([['Verified',!!pr?.verified],['Profile photo',!!pr?.avatar_url],['First opportunity posted',(o||[]).length>0]]);return}
+ const [{data:pr},{data:apps}]=await Promise.all([api.supabase.from('profiles').select('bio,avatar_url,verified').eq('id',me.id).maybeSingle(),api.supabase.from('applications').select('id').eq('talent_id',me.id).limit(1)]);
+ const t={id:me.id,verified:pr?.verified,avatar:pr?.avatar_url,bio:pr?.bio};
+ box.innerHTML=window.badgesHtml([...window.badgesFor(t),['First application',(apps||[]).length>0],['Following someone',(window.followingSet||new Set()).size>0]]);
+}
+window.countdownHtml=j=>{if(j.kind!=='competition'||!j.deadline)return '';
+ const end=new Date(j.deadline+'T23:59:59').getTime();const start=new Date(j.created_at||Date.now()).getTime();const now=Date.now();
+ const left=end-now;const days=Math.max(0,Math.ceil(left/86400000));
+ const pct=Math.min(100,Math.max(0,(now-start)/Math.max(1,end-start)*100));
+ return `<div class="cd" style="margin:12px 0 6px"><div style="font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:600">${left>0?`Closes in ${days} day${days===1?'':'s'}`:'Entries closed'}</div><div style="height:6px;border-radius:6px;background:#ffffff14;overflow:hidden"><div style="height:100%;width:${pct.toFixed(0)}%;background:linear-gradient(90deg,#b388ff,#7c4dff);border-radius:6px"></div></div></div>`};
+async function loadComments(talentId){const box=document.getElementById('commentList');if(!box||!api)return;
+ if(me&&window.isAdmin===undefined){const {data:ad}=await api.supabase.from('admins').select('user_id').eq('user_id',me.id).maybeSingle();window.isAdmin=!!ad}
+ const {data,error}=await api.supabase.from('comments').select('id,author_id,body,created_at').eq('talent_id',talentId).order('created_at',{ascending:false}).limit(50);
+ if(error){box.innerHTML='<p class="muted">Comments could not load.</p>';return}
+ const ids=[...new Set((data||[]).map(c=>c.author_id))];
+ const names={};if(ids.length){const {data:ps}=await api.supabase.from('profiles').select('id,display_name').in('id',ids);(ps||[]).forEach(p=>names[p.id]=p.display_name)}
+ box.innerHTML=(data&&data.length)?data.map(c=>`<div class="row" style="align-items:flex-start"><div style="min-width:0;flex:1"><b>${esc(names[c.author_id]||'Member')}</b> <span class="muted" style="font-size:12px">${esc(new Date(c.created_at).toLocaleDateString())}</span><p style="margin:6px 0 0;white-space:pre-line">${esc(c.body)}</p></div>${me&&c.author_id!==me.id?`<button class="report-btn" onclick="reportTarget('comment','${esc(c.id)}')">Report</button>`:''}${me&&(c.author_id===me.id||window.isAdmin)?`<button class="report-btn" data-delete-comment="${esc(c.id)}" data-talent="${esc(talentId)}">Delete</button>`:''}</div>`).join(''):'<p class="muted">No comments yet. Be the first to leave one.</p>'}
+window.postComment=async talentId=>{if(!me)return toast('Log in to comment.');const ta=document.getElementById('commentBody');const body=(ta?.value||'').trim();
+ if(!body)return toast('Write something first.');if(body.length>500)return toast('Comments can be up to 500 characters.');
+ const {error}=await api.supabase.from('comments').insert({author_id:me.id,talent_id:talentId,body});
+ if(error)return toast(error.message);if(ta)ta.value='';toast('Comment posted.');loadComments(talentId)};
+window.deleteComment=async(commentId,talentId)=>{if(!confirm('Delete this comment?'))return;
+ const {error}=await api.supabase.from('comments').delete().eq('id',commentId);
+ if(error)return toast(error.message);toast('Comment deleted.');loadComments(talentId)};
+window.openCommentsFor=id=>{openPerson(id);setTimeout(()=>{document.getElementById('commentsPanel')?.scrollIntoView({behavior:'smooth',block:'start'})},300)};
+document.addEventListener('click',e=>{
+ const p=e.target.closest('[data-post-comment]');if(p){window.postComment(p.dataset.postComment);return}
+ const d=e.target.closest('[data-delete-comment]');if(d){window.deleteComment(d.dataset.deleteComment,d.dataset.talent);return}
+ const c=e.target.closest('[data-comment-open]');if(c){window.openCommentsFor(c.dataset.commentOpen);return}});
+window.followerCounts={};window.followingSet=new Set();
+async function loadFollows(){if(!api)return;const {data}=await api.supabase.from('follows').select('follower_id,following_id');
+ const counts={};const mine=new Set();(data||[]).forEach(r=>{counts[r.following_id]=(counts[r.following_id]||0)+1;if(r.follower_id===window.meId)mine.add(r.following_id)});
+ window.followerCounts=counts;window.followingSet=mine;render();loadFollowList();loadMyBadges()}
+async function loadFollowList(){const box=document.getElementById('followList');if(!box||!api||!me)return;
+ const ids=[...window.followingSet];
+ if(!ids.length){box.innerHTML='<p class="muted">You are not following anyone yet. Open a talent profile and tap Follow.</p>';return}
+ const {data:people}=await api.supabase.from('profiles').select('id,display_name').in('id',ids);
+ box.innerHTML=ids.map(id=>`<div class="row"><span>${esc((people||[]).find(p=>p.id===id)?.display_name||'Member')}</span><span class="grow"></span><button class="btn secondary" data-follow="${esc(id)}">Unfollow</button></div>`).join('')}
+window.toggleFollow=async id=>{if(!me)return toast('Log in to follow people.');if(me.id===id)return;
+ const following=window.followingSet.has(id);
+ const {error}=following?await api.supabase.from('follows').delete().eq('follower_id',me.id).eq('following_id',id):await api.supabase.from('follows').insert({follower_id:me.id,following_id:id});
+ if(error)return toast(error.message);
+ await loadFollows();
+ if(document.querySelector('#personActions [data-follow="'+id+'"]')&&talents.find(x=>x.id===id))openPerson(id)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-follow]');if(!b)return;window.toggleFollow(b.dataset.follow)});
+window.likeCounts={};window.myLikes=new Set();
+async function loadLikes(){if(!api)return;const {data}=await api.supabase.from('likes').select('liker_id,talent_id');
+ const counts={};const mine=new Set();(data||[]).forEach(r=>{counts[r.talent_id]=(counts[r.talent_id]||0)+1;if(r.liker_id===window.meId)mine.add(r.talent_id)});
+ window.likeCounts=counts;window.myLikes=mine;render()}
+window.toggleLike=async id=>{if(!me)return toast('Log in to like profiles.');if(me.id===id)return;
+ const liked=window.myLikes.has(id);
+ const {error}=liked?await api.supabase.from('likes').delete().eq('liker_id',me.id).eq('talent_id',id):await api.supabase.from('likes').insert({liker_id:me.id,talent_id:id});
+ if(error)return toast(error.message);
+ await loadLikes();
+ if(document.querySelector('#personActions [data-like="'+id+'"]')&&talents.find(x=>x.id===id))openPerson(id)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-like]');if(!b)return;window.toggleLike(b.dataset.like)});
+async function promotePost(id){const {data:{session}}=await api.supabase.auth.getSession();
+ if(!session)return toast('Log in first.');
+ toast('Opening secure payment…');
+ const res=await fetch('https://fbvgrgcavzglbwbsakph.supabase.co/functions/v1/start-promotion',{method:'POST',headers:{authorization:'Bearer '+session.access_token,'content-type':'application/json'},body:JSON.stringify({opportunity_id:id})});
+ const out=await res.json().catch(()=>({}));
+ if(!res.ok||!out.authorization_url)return toast(out.error||'Could not start the promotion.');
+ window.location.href=out.authorization_url}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-business]');if(!b||!b.dataset.business)return;openBusiness(b.dataset.business)});
+async function openBusiness(id){
+ const {data:p}=await api.supabase.from('profiles').select('display_name,city,bio,avatar_url,verified').eq('id',id).maybeSingle();
+ if(!p)return toast('This business could not be found.');
+ const today=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
+ const {data:posts}=await api.getOpenOpportunities();
+ const mine=(posts||[]).filter(j=>j.business_id===id&&(!j.deadline||j.deadline>=today));
+ const pic=p.avatar_url?`<img src="${esc(p.avatar_url)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`:esc((p.display_name||'B')[0].toUpperCase());
+ $('detail').innerHTML=`<div style="display:flex;gap:16px;align-items:center;margin-bottom:6px"><div style="width:84px;height:84px;flex:0 0 84px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#9a62f0,#45316e);font-weight:800;font-size:30px">${pic}</div><div style="min-width:0"><h1 style="font-size:22px;margin:0 0 4px;letter-spacing:-.2px">${esc(p.display_name||'Business')} ${p.verified?'<span class="verified" aria-label="Verified"></span>':''}</h1><div class="muted">Business account${p.city?' · '+esc(p.city):''}</div></div></div>`
+ +`<div class="panel"><h3>About</h3><p>${esc(p.bio||'No description yet.')}</p></div>`
+ +`<div class="panel" id="bizPosts"><h3>Open opportunities</h3>${mine.length?mine.map(j=>`<div class="row"><span><b>${esc(j.title)}</b><br><span class="muted">${esc(j.location||'')}</span></span><span class="grow"></span><button class="btn secondary" onclick="openJob('${j.id}')">View</button></div>`).join(''):'<p class="muted">No open opportunities right now.</p>'}</div>`
+ +`<div class="panel" id="bizActions"></div><button class="btn secondary full" onclick="show('opportunities')">Back to Opportunities</button>`;
+ show('detail');
+ if(me&&me.id!==id)$('detail').querySelector('#bizActions').innerHTML=`<button class="btn full" onclick="msgUser('${id}')">Message ${esc(p.display_name||'this business')}</button>`;
+}
+async function loadMyAvatar(){if(!api||!me)return;const {data}=await api.supabase.from('profiles').select('avatar_url').eq('id',me.id).maybeSingle();
+const h=$('headAvatar');if(!h)return;const name=(me.user_metadata?.display_name||me.email||'V');
+h.innerHTML=data?.avatar_url?`<img src="${esc(data.avatar_url)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`:esc(name[0].toUpperCase())}
+async function loadPicPanel(){const {data}=await api.supabase.from('profiles').select('avatar_url').eq('id',me.id).maybeSingle();
+const p=$('picPreview');if(!p)return;p.innerHTML=data?.avatar_url?`<img src="${esc(data.avatar_url)}" alt="Your profile picture" style="width:100%;height:100%;object-fit:cover">`:esc((me.user_metadata?.display_name||'V')[0].toUpperCase())}
+document.addEventListener('click',e=>{const img=e.target.closest('img');if(!img)return;
+if(img.closest('#detail')||img.closest('#picPreview')||img.closest('#headAvatar')){
+ let o=document.getElementById('lightbox');if(!o){o=document.createElement('div');o.id='lightbox';
+  o.style.cssText='position:fixed;inset:0;background:#000e;display:grid;place-items:center;z-index:100;padding:20px';
+  o.innerHTML='<img alt="" style="max-width:100%;max-height:86vh;border-radius:16px;object-fit:contain"><button class="btn secondary" style="position:absolute;top:16px;right:16px">Close</button>';
+  o.addEventListener('click',ev=>{if(ev.target===o||ev.target.tagName==='BUTTON')o.remove()});document.body.appendChild(o)}
+ o.querySelector('img').src=img.src}});
+$('picSave').onclick=async()=>{if(!me)return toast('Log in first.');
+ const file=$('picFile').files[0];if(!file)return toast('Choose a picture first.');
+ if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>3*1024*1024)return toast('Use a JPG, PNG or WebP under 3 MB.');
+ const btn=$('picSave');btn.disabled=true;btn.textContent='Saving…';
+ try{const ext=file.type==='image/png'?'png':file.type==='image/webp'?'webp':'jpg';const path=`${me.id}/avatar-${Date.now()}.${ext}`;
+  const {error:upErr}=await api.supabase.storage.from('talent-media').upload(path,file,{upsert:false,contentType:file.type});if(upErr)throw upErr;
+  const url=api.supabase.storage.from('talent-media').getPublicUrl(path).data.publicUrl;
+  const {error:avErr}=await api.supabase.from('profiles').update({avatar_url:url}).eq('id',me.id);if(avErr)throw avErr;
+  $('picFile').value='';toast('Profile picture saved.');await loadPicPanel();await loadMyAvatar();await loadTalent();
+ }catch(err){toast(err.message)}
+ btn.disabled=false;btn.textContent='Save picture'};
+document.addEventListener('click',e=>{if(e.target.closest('button,a,video,select,input'))return;const c=e.target.closest('article[data-person]');if(c&&c.dataset.person)openPerson(c.dataset.person)});
+function openPerson(id){const t=talents.find(x=>x.id===id);if(!t)return;
+const cover=t.media?(t.media.type==='video'?`<video src="${esc(t.media.url)}#t=0.1" controls playsinline preload="metadata" style="width:100%;border-radius:16px;max-height:360px;background:#000"></video>`:`<img src="${esc(t.media.url)}" alt="" style="width:100%;border-radius:16px;max-height:360px;object-fit:cover">`):`<div style="height:220px;border-radius:16px;display:grid;place-items:center;font-size:64px;background:linear-gradient(135deg,#503177,#1c1630)">${esc(t.emoji||'✨')}</div>`;
+const isMe=t.id===me?.id;
+$('detail').innerHTML=`${cover}<div class="welcome" style="margin-top:18px"><h1 style="font-size:24px">${esc(t.name)} ${t.verified?'<span class="verified" aria-label="Verified"></span>':''}${(window.availableSet||new Set()).has(t.id)?' <span class="pill" style="background:#2ecc8a22;color:#2ecc8a;font-size:12px">Available now</span>':''}</h1><p>${esc(t.city||'')}${t.category?' · '+esc(t.category):''}</p></div><div class="panel"><h3>About</h3><p>${esc(t.bio||'No description yet.')}</p></div><div class="panel"><h3>Achievements</h3><div class="badge-wrap">${window.badgesHtml(window.badgesFor(t))}</div></div><div class="panel" id="commentsPanel"><h3>Comments</h3><div id="commentList"><p class="muted">Loading comments…</p></div>${me?`<textarea id="commentBody" maxlength="500" rows="3" placeholder="Leave a kind, respectful comment…" style="width:100%;margin:12px 0;padding:12px;border-radius:12px;background:#0e0b17;color:var(--text);border:1px solid var(--line);font:inherit;resize:vertical"></textarea><button class="btn full" data-post-comment="${esc(t.id)}">Post comment</button>`:'<p class="muted">Log in to leave a comment.</p>'}</div><div class="panel" id="personActions"></div><button class="btn secondary full" onclick="show('discover')">Back to Discover</button>`;
+show('detail');
+if(t.id)loadComments(t.id);if(!isMe&&t.id){$('detail').querySelector('#personActions').innerHTML=`<button class="btn full" data-follow="${t.id}">${(window.followingSet||new Set()).has(t.id)?'Following':'Follow'} · ${(window.followerCounts||{})[t.id]||0} followers</button><button class="btn secondary full" data-like="${t.id}">${(window.myLikes||new Set()).has(t.id)?'♥ Liked':'♡ Like'} · ${(window.likeCounts||{})[t.id]||0}</button><button class="btn full" onclick="msgUser('${t.id}')">Message</button><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="report-btn" data-share="${esc(t.name)}">Share</button><button class="report-btn" onclick="reportTarget('talent_profile','${t.id}')">Report profile</button><button class="report-btn" onclick="blockUser('${t.id}')">Block</button></div>`}}
+async function loadChecklist(){const box=$('startList');if(!api||!me)return;
+const {data:p}=await api.supabase.from('profiles').select('bio,avatar_url,talent_categories').eq('id',me.id).maybeSingle();
+const {data:apps}=await api.supabase.from('applications').select('id').eq('talent_id',me.id).limit(1);
+const items=[['Add a profile photo',!!p?.avatar_url,'upload'],['Describe your talent',!!p?.bio,'upload'],['Choose a category',(p?.talent_categories||[]).length>0,'upload'],['Apply to an opportunity',(apps||[]).length>0,'opportunities']];
+const done=items.filter(i=>i[1]).length;
+if(done===items.length){$('startPanel').classList.add('hidden');return}
+box.innerHTML=`<p class="muted">${done} of ${items.length} done</p>`+items.map(([t,ok,where])=>`<div class="row"><span>${ok?'✓':'○'} ${esc(t)}</span><span class="grow"></span>${ok?'':`<button class="btn secondary" data-go="${where}">Go</button>`}</div>`).join('');
+box.onclick=e=>{const b=e.target.closest('[data-go]');if(!b)return;show(b.dataset.go)}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;
+const link='https://yzkhid.github.io/VAYLO-/';const text=b.dataset.share+' on VAYLO';
+if(navigator.share){navigator.share({title:'VAYLO',text,url:link}).catch(()=>{})}
+else if(navigator.clipboard){navigator.clipboard.writeText(link).then(()=>toast('Link copied. Paste it to share.'))}});
+window.downloadBackup=async()=>{if(!me)return toast('Log in first.');
+const tables=['profiles','opportunities','applications','talent_media','reports'];
+const out={exported_at:new Date().toISOString(),tables:{}};
+for(const t of tables){const {data,error}=await api.supabase.from(t).select('*').limit(10000);out.tables[t]=error?{error:error.message}:data}
+const blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);
+const a=document.createElement('a');a.href=url;a.download='vaylo-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+toast('Backup downloaded. Store it somewhere private.')};
+async function checkNewApplicants(){if(!me||me.user_metadata.account_type!=='business')return;
+const seen=localStorage.getItem('vaylo_seen_apps')||'1970-01-01T00:00:00Z';
+const {count}=await api.supabase.from('applications').select('id',{count:'exact',head:true}).gt('created_at',seen);
+const btn=document.querySelector('.nav button[data-screen="profile"]');if(btn)btn.classList.toggle('unread-apps',(count||0)>0)}
+document.querySelector('.nav button[data-screen="profile"]')?.addEventListener('click',()=>{localStorage.setItem('vaylo_seen_apps',new Date().toISOString());document.querySelector('.nav button[data-screen="profile"]').classList.remove('unread-apps')});
+window.exportApplicants=async id=>{const {data,error}=await api.supabase.from('applications').select('status,created_at,message,profiles:talent_id(display_name,city)').eq('opportunity_id',id).order('created_at',{ascending:false});
+if(error)return toast(error.message);if(!data.length)return toast('No applications to download yet.');
+const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+const rows=[['Name','City','Status','Applied on','Message'].map(q).join(',')].concat(data.map(a=>[a.profiles?.display_name,a.profiles?.city,a.status,new Date(a.created_at).toLocaleDateString(),a.message].map(q).join(',')));
+const blob=new Blob(['\ufeff'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'});
+const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='vaylo-applicants.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+async function loadPosts(){const box=$('postsList');if(!api||!me)return;
+const {data,error}=await api.supabase.from('opportunities').select('id,title,status,created_at').eq('business_id',me.id).order('created_at',{ascending:false});
+if(error){box.textContent=error.message;return}
+const counts={};if(data.length){const {data:apps}=await api.supabase.from('applications').select('opportunity_id').in('opportunity_id',data.map(p=>p.id));(apps||[]).forEach(a=>counts[a.opportunity_id]=(counts[a.opportunity_id]||0)+1)}
+box.innerHTML=data.length?data.map(p=>`<div class="row"><span><b>${esc(p.title)}</b><br><span class="muted">${p.status==='open'?'Open':'Closed'} · ${counts[p.id]||0} application${(counts[p.id]||0)===1?'':'s'}</span></span><span class="grow"></span>${p.status==='open'?`<button class="btn secondary" data-promote="${esc(p.id)}">Promote</button> `:''}<button class="btn secondary" data-toggle="${esc(p.id)}" data-to="${p.status==='open'?'closed':'open'}">${p.status==='open'?'Close':'Reopen'}</button></div>`).join(''):'<p class="muted">You have not posted any opportunities yet.</p>';
+box.onclick=async e=>{const pr=e.target.closest('[data-promote]');if(pr){promotePost(pr.dataset.promote);return}const b=e.target.closest('[data-toggle]');if(!b)return;b.disabled=true;const {error}=await api.supabase.from('opportunities').update({status:b.dataset.to}).eq('id',b.dataset.toggle).eq('business_id',me.id);if(error){b.disabled=false;return toast(error.message)}toast(b.dataset.to==='open'?'Post reopened.':'Post closed. It is hidden from talent.');loadPosts();loadJobs()}}
+let editingJobId=null;
+window.editJob=id=>{const j=jobs.find(x=>x.id===id);if(!j)return;const f=$('jobForm');
+f.elements.title.value=j.title||'';f.elements.category.value=j.category||'';f.elements.location.value=j.location||'';f.elements.details.value=j.details||'';f.elements.deadline.value=j.deadline||'';if(f.elements.kind)f.elements.kind.value=j.kind||'job';
+editingJobId=id;f.querySelector('button').textContent='Save changes';
+show(f.closest('.screen').id);window.scrollTo(0,0);toast('Editing your post. Change the details, then save.')};
+window.deleteMyAccount=async()=>{if(!me)return toast('Log in first.');
+const word=prompt('This permanently deletes your account, profile, messages, applications and uploads.\n\nType DELETE to confirm.');
+if(word!=='DELETE')return toast('Your account was not deleted.');
+const {data:{session}}=await api.supabase.auth.getSession();
+if(!session)return toast('Please log in again, then try once more.');
+const res=await fetch('https://fbvgrgcavzglbwbsakph.supabase.co/functions/v1/delete-account',{method:'POST',headers:{authorization:'Bearer '+session.access_token,'content-type':'application/json'},body:'{}'});
+const out=await res.json().catch(()=>({}));
+if(!res.ok)return toast(out.error||'Could not delete your account.');
+await api.supabase.auth.signOut();toast('Your account has been deleted.');setTimeout(()=>location.reload(),1200)};
+const statusLabels={submitted:'Sent',reviewing:'Under review',shortlisted:'Shortlisted',declined:'Not selected',accepted:'Accepted'};
+async function loadApplied(){const box=$('appliedList');if(!api||!me)return;
+const {data,error}=await api.supabase.from('applications').select('id,status,created_at,opportunities(title,location,kind)').eq('talent_id',me.id).order('created_at',{ascending:false});
+if(error){box.textContent=error.message;return}
+box.onclick=async e=>{const b=e.target.closest('[data-withdraw]');if(!b)return;if(!confirm('Withdraw this application? The business will no longer see it.'))return;b.disabled=true;const {error}=await api.supabase.from('applications').delete().eq('id',b.dataset.withdraw).eq('talent_id',me.id);if(error){b.disabled=false;return toast(error.message)}toast('Application withdrawn.');loadApplied()};
+box.innerHTML=data.length?data.map(a=>`<div class="row"><span><b>${esc(a.opportunities?.title||'Opportunity')}</b><br><span class="muted">${esc(a.opportunities?.location||'')} · applied ${esc(new Date(a.created_at).toLocaleDateString())}</span></span><span class="grow"></span><span class="pill">${esc(a.opportunities?.kind==='competition'&&a.status==='accepted'?'Winner':(statusLabels[a.status]||a.status))}</span> <button class="report-btn" data-withdraw="${esc(a.id)}">Withdraw</button></div>`).join(''):'<p class="muted">You have not applied to any opportunities yet.</p>'}
+$('appliedRefresh').onclick=loadApplied;
+window.closeJob=async id=>{if(!me)return;if(!confirm('Remove this opportunity? Applications to it will also be removed. This cannot be undone.'))return;
+const {error}=await api.supabase.from('opportunities').delete().eq('id',id).eq('business_id',me.id);
+if(error)return toast(error.message);
+toast('Your opportunity was removed.');await loadJobs();};
+let myBlocks=new Set();
+async function loadBlocks(){if(!api||!me)return;const {data,error}=await api.supabase.from('blocks').select('blocked_id').eq('blocker_id',me.id);
+if(error){toast(error.message);return}
+myBlocks=new Set(data.map(r=>r.blocked_id));
+const box=$('blockList');
+const ids=[...myBlocks];
+if(!ids.length){box.innerHTML='<p class="muted">You have not blocked anyone.</p>';return}
+const {data:people}=await api.supabase.from('profiles').select('id,display_name').in('id',ids);
+box.innerHTML=ids.map(id=>`<div class="row"><span>${esc(people?.find(p=>p.id===id)?.display_name||'Member')}</span><span class="grow"></span><button class="btn secondary" data-unblock="${esc(id)}">Unblock</button></div>`).join('');
+box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const {error}=await api.supabase.from('blocks').delete().eq('blocker_id',me.id).eq('blocked_id',b.dataset.unblock);if(error)return toast(error.message);await loadBlocks();loadTalent();toast('Unblocked.')})}
+window.blockUser=async id=>{if(!me){show('profile');return toast('Log in first to block someone.')}
+if(!confirm('Block this person? You will no longer see their profile or be able to message them. Blocking does not stop them contacting you, so report them if they do.'))return;
+const {error}=await api.supabase.from('blocks').insert({blocker_id:me.id,blocked_id:id});
+if(error&&error.code!=='23505')return toast(error.message);
+await loadBlocks();loadTalent();toast('Blocked. You can undo this on Profile.')};
+$('verifySearch').oninput=()=>loadVerify();
+async function loadVerify(){const box=$('verifyList');const q=$('verifySearch').value.trim();
+if(q.length<2){box.innerHTML='<p class="muted">Type at least 2 letters.</p>';return}
+const {data,error}=await api.supabase.from('profiles').select('id,display_name,account_type,verified,suspended').ilike('display_name','%'+q+'%').limit(10);
+if(error){box.textContent=error.message;return}
+box.innerHTML=data.map(p=>`<div class="row"><span>${esc(p.display_name)} <span class="pill">${esc(p.account_type)}</span>${p.suspended?' <span class="pill">suspended</span>':''}</span><span class="grow"></span><button class="btn ${p.verified?'secondary':''}" data-vid="${esc(p.id)}" data-v="${p.verified?'0':'1'}">${p.verified?'Remove badge':'Verify'}</button> <button class="btn secondary" data-sid="${esc(p.id)}" data-s="${p.suspended?'0':'1'}">${p.suspended?'Reinstate':'Suspend'}</button></div>`).join('')||'<p class="muted">No matches.</p>';
+box.querySelectorAll('[data-vid]').forEach(b=>b.onclick=async()=>{b.disabled=true;const {error}=await api.supabase.from('profiles').update({verified:b.dataset.v==='1'}).eq('id',b.dataset.vid);if(error)toast(error.message);loadVerify();loadTalent()});box.querySelectorAll('[data-sid]').forEach(b=>b.onclick=async()=>{if(b.dataset.sid===me?.id)return toast('You cannot suspend your own account.');b.disabled=true;const {error}=await api.supabase.from('profiles').update({suspended:b.dataset.s==='1'}).eq('id',b.dataset.sid);if(error)toast(error.message);loadVerify();loadTalent()})}
+async function checkAdmin(){
+  const {data,error}=await api.supabase.rpc('is_vaylo_admin');
+  if(error){console.warn('Admin check failed:',error.message);return}
+  if(data===true){$('adminPanel').classList.remove('hidden');$('adminReportsPanel').classList.remove('hidden');$('verifyPanel').classList.remove('hidden');loadAdmin();loadAdminReports()}
+}
+async function loadAdmin(){const box=$('adminList');const {data,error}=await api.supabase.from('talent_media').select('id,storage_path,media_type,caption,profiles:owner_id(display_name)').eq('moderation_status','pending').order('created_at');
+if(error){box.textContent=error.message;return}
+box.innerHTML=data.map(m=>{const url=api.supabase.storage.from('talent-media').getPublicUrl(m.storage_path).data.publicUrl;
+return `<div class="panel">${m.media_type==='video'?`<video src="${esc(url)}#t=0.1" controls playsinline preload="metadata" style="width:100%;max-height:260px"></video>`:`<img src="${esc(url)}" alt="" style="width:100%;max-height:260px;object-fit:contain">`}<p><b>${esc(m.profiles?.display_name||'Member')}</b> ${esc(m.caption||'')}</p><div class="row"><button class="btn" data-a="approved" data-id="${esc(m.id)}">Approve</button> <button class="btn secondary" data-a="rejected" data-id="${esc(m.id)}">Reject</button> <button class="btn secondary" data-a="delete" data-id="${esc(m.id)}" data-path="${esc(m.storage_path)}">Delete</button></div></div>`}).join('')||'<p class="muted">Nothing waiting for review.</p>';
+box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{b.disabled=true;let err;
+if(b.dataset.a==='delete'){await api.supabase.storage.from('talent-media').remove([b.dataset.path]);err=(await api.supabase.from('talent_media').delete().eq('id',b.dataset.id)).error}
+else err=(await api.supabase.from('talent_media').update({moderation_status:b.dataset.a}).eq('id',b.dataset.id)).error;
+if(err)toast(err.message);loadAdmin();loadTalent()})}
+$('adminRefresh').onclick=loadAdmin;
+
+let reportTargetInfo=null;
+window.reportTarget=(targetType,targetId,snapshot)=>{
+  if(!me){show('profile');toast('Log in before submitting a report.');return}
+  if(!targetType||!targetId)return toast('This item cannot be reported.');
+  reportTargetInfo={target_type:targetType,target_id:targetId,_snap:snapshot||null};
+  $('reportForm').reset();$('reportMessage').textContent='';
+  $('reportDialog').showModal();
+};
+$('cancelReport').onclick=()=>{$('reportDialog').close();reportTargetInfo=null};
+$('reportForm').onsubmit=async e=>{
+  e.preventDefault();
+  if(!me||!reportTargetInfo)return;
+  const form=e.target,button=form.querySelector('button[type="submit"]');
+  button.disabled=true;$('reportMessage').textContent='Submitting…';
+  const {_snap,...target}=reportTargetInfo;const extra=[form.elements.details.value.trim(),_snap?'Reported message text: '+_snap:''].filter(Boolean).join('\n\n');const payload={reporter_id:me.id,...target,reason:form.elements.reason.value,details:extra||null};
+  const {error}=await api.supabase.from('reports').insert(payload);
+  button.disabled=false;
+  if(error){
+    $('reportMessage').textContent=error.code==='23505'?'You have already reported this item.':'Could not submit: '+error.message;
+    return;
+  }
+  $('reportDialog').close();reportTargetInfo=null;toast('Report submitted privately to VAYLO. Thank you.');
+};
+async function loadAdminReports(){
+  const box=$('adminReportsList');if(!box||!me)return;
+  box.textContent='Loading reports…';
+  const {data,error}=await api.supabase.from('reports').select('id,reporter_id,target_type,target_id,reason,details,status,admin_note,created_at').order('created_at',{ascending:false});
+  if(error){box.textContent='Could not load reports: '+error.message;return}
+  if(!data?.length){box.innerHTML='<p class="muted">No reports have been submitted.</p>';return}
+  box.innerHTML=data.map(r=>`<article class="admin-report">
+    <div class="row"><b>${esc(r.target_type.replaceAll('_',' '))}</b><span class="grow"></span><span class="pill">${esc(r.status)}</span></div>
+    <p><b>Reason:</b> ${esc(r.reason.replaceAll('_',' '))}</p>
+    <p class="meta">Target: ${esc(r.target_id)}<br>Reporter: ${esc(r.reporter_id)}<br>Received: ${esc(new Date(r.created_at).toLocaleString())}</p>
+    ${r.details?`<p>${esc(r.details)}</p>`:''}
+    ${r.admin_note?`<p class="meta">Admin note: ${esc(r.admin_note)}</p>`:''}
+    <div class="field"><label>Admin note</label><input data-note="${esc(r.id)}" maxlength="2000" placeholder="Optional review note" value="${esc(r.admin_note||'')}"></div>
+    <div class="report-actions">
+      <button class="btn" data-report-status="reviewing" data-report-id="${esc(r.id)}">Reviewing</button>
+      <button class="btn" data-report-status="action_taken" data-report-id="${esc(r.id)}">Action taken</button>
+      <button class="btn secondary" data-report-status="dismissed" data-report-id="${esc(r.id)}">Dismiss</button>
+    </div></article>`).join('');
+  box.querySelectorAll('[data-report-status]').forEach(btn=>btn.onclick=async()=>{
+    btn.disabled=true;
+    const id=btn.dataset.reportId,status=btn.dataset.reportStatus;
+    const note=box.querySelector(`[data-note="${id}"]`)?.value.trim()||null;
+    const {error:updateError}=await api.supabase.from('reports').update({status,admin_note:note,reviewed_by:me.id,reviewed_at:new Date().toISOString()}).eq('id',id);
+    if(updateError)toast(updateError.message);else toast('Report updated.');
+    await loadAdminReports();
+  });
+}
+$('adminReportsRefresh').onclick=loadAdminReports;
+async function loadMyMedia(){if(!api||!me)return;const box=$('myMedia');const {data,error}=await api.supabase.from('talent_media').select('id,storage_path,media_type,caption,moderation_status').eq('owner_id',me.id).order('created_at',{ascending:false});
+if(error){box.textContent=error.message;return}
+box.innerHTML=data.map(m=>`<div class="row"><span>${m.media_type==='video'?'🎬':'🖼️'} ${esc(m.caption||m.storage_path.split('/').pop().slice(37))}</span><span class="grow"></span><span class="pill">${esc(m.moderation_status)}</span> <button class="btn secondary" data-id="${esc(m.id)}" data-path="${esc(m.storage_path)}">Delete</button></div>`).join('')||'<p class="muted">Nothing uploaded yet.</p>';
+box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{b.disabled=true;await api.supabase.storage.from('talent-media').remove([b.dataset.path]);const {error}=await api.supabase.from('talent_media').delete().eq('id',b.dataset.id);if(error)toast(error.message);loadMyMedia();loadTalent()})}
+$('mediaForm').onsubmit=async e=>{e.preventDefault();const f=e.target,file=f.elements.file.files[0],msg=$('mediaMsg'),btn=f.querySelector('button');if(!file)return;
+const ok=['image/jpeg','image/png','image/webp','video/mp4','video/webm','video/quicktime'];
+if(!ok.includes(file.type)){msg.textContent='Use a JPG, PNG, WebP, MP4, MOV or WebM file.';return}
+const isV=file.type.startsWith('video/');if(file.size>(isV?25:5)*1024*1024){msg.textContent=isV?'Videos must be under 25 MB.':'Photos must be under 5 MB.';return}
+btn.disabled=true;msg.textContent='Uploading… keep this page open.';
+try{await api.publishTalentVideo(file,{caption:f.elements.caption.value.trim()||null,category:null});f.reset();msg.textContent='Uploaded. It will appear on your profile once approved.';loadMyMedia()}
+catch(err){msg.textContent=err.message}
+btn.disabled=false};let poll,openConv;
+async function nameOf(id){const {data}=await api.supabase.from('profiles').select('display_name').eq('id',id).maybeSingle();return data?.display_name||'Member'}
+async function checkUnread(convs){
+  if(!me||!convs?.length)return;
+  const {data:msgs}=await api.supabase.from('messages').select('conversation_id,sender_id,created_at').in('conversation_id',convs.map(c=>c.id)).neq('sender_id',me.id).order('created_at',{ascending:false}).limit(500);
+  const latest={};(msgs||[]).forEach(m=>{if(!latest[m.conversation_id])latest[m.conversation_id]=m.created_at});
+  let unread=0;
+  convs.forEach(c=>{const seen=localStorage.getItem('vaylo_seen_'+c.id);const t=latest[c.id];c._unread=!!(t&&(!seen||new Date(t)>new Date(seen)));if(c._unread)unread++});
+  const btn=document.querySelector('.nav button[data-screen="profile"]');if(btn)btn.classList.toggle('unread',unread>0);
+}
+async function loadInbox(){if(!api||!me)return;const {data,error}=await api.supabase.from('conversations').select('id,user_one,user_two,a:profiles!conversations_user_one_fkey(display_name),b:profiles!conversations_user_two_fkey(display_name)').order('created_at',{ascending:false});
+const box=$('inboxList');if(error){box.textContent=error.message;return}await checkUnread(data);
+box.innerHTML=data.length?data.map(c=>{const mine=c.user_one===me.id,other=mine?c.b:c.a,oid=mine?c.user_two:c.user_one;return `<button class="btn secondary full" onclick="msgUser('${oid}')">${esc(other?.display_name||'Member')}</button>${c._unread?' <span class="pill">New</span>':''}`}).join(''):'<p class="muted">No conversations yet. Tap Message on a profile or an application.</p>'}
+$('inboxRefresh').onclick=loadInbox;
+window.msgUser=async id=>{if(!me){show('profile');return toast('Log in first to send messages.')}if(myBlocks.has(id))return toast('You have blocked this person. Unblock them on Profile to message.');
+try{const conv=await api.startConversation(id);openChat(conv.id,await nameOf(id))}catch(err){toast(/row-level security/i.test(err.message)?"You can't message this person.":err.message)}};
+async function openChat(convId,name){openConv=convId;const box=$('chat');
+box.innerHTML=`<div class="welcome"><h1>${esc(name)}</h1></div><div id="msgs" class="panel"></div><form id="msgForm" class="panel"><div class="field"><input name="body" maxlength="4000" placeholder="Write a message…" autocomplete="off" required></div><button class="btn full">Send</button></form><button class="btn secondary full" id="chatBack">Back</button>`;
+show('chat');const msgs=box.querySelector('#msgs');msgs.onclick=e=>{const b=e.target.closest('[data-report]');if(!b)return;window.reportTarget('message',b.dataset.report,b.dataset.body)};
+async function refresh(){if(openConv!==convId)return;const {data,error}=await api.supabase.from('messages').select('id,sender_id,body,created_at').eq('conversation_id',convId).order('created_at');
+if(error)return;localStorage.setItem('vaylo_seen_'+convId,new Date().toISOString());const atEnd=msgs.scrollHeight-msgs.scrollTop-msgs.clientHeight<80;
+msgs.innerHTML=data.map(m=>`<p style="text-align:${m.sender_id===me.id?'right':'left'}"><span class="pill">${esc(m.body)}</span>${m.sender_id!==me.id?`<br><button class="report-btn" data-report="${esc(m.id)}" data-body="${esc(m.body)}">Report message</button>`:''}</p>`).join('')||'<p class="muted">Say hello 👋</p>';if(atEnd)msgs.scrollTop=msgs.scrollHeight}
+await refresh();clearInterval(poll);poll=setInterval(refresh,5000);
+box.querySelector('#msgForm').onsubmit=async e=>{e.preventDefault();const f=e.target,body=f.elements.body.value.trim();if(!body)return;f.elements.body.value='';
+const {error}=await api.sendMessage(convId,body);if(error){f.elements.body.value=body;return toast(/row-level security/i.test(error.message)?"You can't message this person.":error.message)}await refresh();msgs.scrollTop=msgs.scrollHeight};
+box.querySelector('#chatBack').onclick=()=>{openConv=null;clearInterval(poll);show('profile');loadInbox()}}
+async function loadJobs(){const box=document.getElementById('jobs');box.innerHTML='<div class="empty">Loading opportunities…</div>';
+const timer=setTimeout(()=>{box.innerHTML='<div class="empty">This is taking longer than expected. Check your connection and tap Opportunities again.</div>'},12000);
+try{const {data,error}=await api.getOpenOpportunities();clearTimeout(timer);if(error)throw error;
+const bizIds=[...new Set(data.map(j=>j.business_id).filter(Boolean))];const avatars={};if(bizIds.length){const {data:bp}=await api.supabase.from('profiles').select('id,avatar_url').in('id',bizIds);(bp||[]).forEach(p=>avatars[p.id]=p.avatar_url)}
+const todayStr=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
+jobs=[...data.filter(j=>!j.deadline||j.deadline>=todayStr).map(j=>({...j,company:j.profiles?.display_name||'Business',avatar:avatars[j.business_id]||null,promoted:!!(j.promoted_until&&new Date(j.promoted_until)>new Date())})).sort((a,b)=>(b.promoted?1:0)-(a.promoted?1:0)),...sampleJobs];
+$('jobCount').textContent=data.filter(j=>j.business_id===window.meId).length;render();
+}catch(err){clearTimeout(timer);box.innerHTML='<div class="empty">Could not load opportunities: '+esc(err.message||String(err))+'</div>';console.error(err)}}
+$('jobForm').onsubmit=async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('button');
+if(!me){show('profile');return toast('Log in with a Business account first.')}
+if(me.user_metadata.account_type!=='business')return toast('Only Business accounts can post opportunities.');
+btn.disabled=true;
+try{const fd=Object.fromEntries(new FormData(f));const wasEditing=editingJobId;const {error}=wasEditing?await api.supabase.from('opportunities').update({title:fd.title,category:fd.category,location:fd.location,details:fd.details,deadline:fd.deadline||null,kind:fd.kind||'job'}).eq('id',wasEditing).eq('business_id',me.id):await api.supabase.from('opportunities').insert({business_id:me.id,title:fd.title,category:fd.category,location:fd.location,details:fd.details,deadline:fd.deadline||null,kind:fd.kind||'job'});if(error)throw error;editingJobId=null;f.querySelector('button').textContent='Post opportunity';f.reset();await loadJobs();show('opportunities');toast(wasEditing?'Your opportunity was updated.':'Your opportunity is posted.')}
+catch(err){toast(err.message)}
+btn.disabled=false};
+window.openJob=async id=>{const j=jobs.find(x=>x.id===id),box=$('detail');if(!j)return;
+let wb='';if(j.winner_id){const {data:w}=await api.supabase.from('profiles').select('display_name,avatar_url').eq('id',j.winner_id).maybeSingle();if(w)wb=`<div class="winner-banner"><div class="mini-av wb-av">${w.avatar_url?`<img src="${esc(w.avatar_url)}" alt="">`:esc((w.display_name||'W')[0].toUpperCase())}</div><div><div class="wb-k">🏆 Winner</div><b class="wb-n">${esc(w.display_name||'Member')}</b></div></div>`}
+box.innerHTML=`${wb}<div class="opp-head"><div class="opp-tags"><span class="pill">${esc(j.category||'')}</span>${j.kind==='competition'?'<span class="pill">Competition</span>':''}${j.deadline?`<span class="pill">Apply by ${esc(new Date(j.deadline+'T00:00').toLocaleDateString())}</span>`:''}</div>${window.countdownHtml?window.countdownHtml(j):''}<h1 class="opp-title">${esc(j.title)}</h1><div class="opp-meta"><span class="mini-av">${j.avatar?`<img src="${esc(j.avatar)}" alt="">`:esc((j.company||'B')[0].toUpperCase())}</span><span>${esc(j.company)}</span><span class="opp-sep">·</span><span>${esc(j.location||'')}</span></div></div><div class="panel opp-body"><h3>About this opportunity</h3><p>${esc(j.details)}</p><div class="report-actions">${j.id?`<button class="report-btn" onclick="reportTarget('opportunity','${j.id}')">Report opportunity</button>`:''}${j.business_id?`<button class="report-btn" onclick="reportTarget('business_account','${j.business_id}')">Report business</button>`:''}</div></div><div id="applyArea"></div><button class="btn secondary full" onclick="show('opportunities')">Back</button>`;
+show('detail');const area=box.querySelector('#applyArea');
+if(!me){area.innerHTML='<div class="panel">Log in with a Talent account on the Profile tab to apply.</div>';return}
+if(j.business_id===me.id){area.innerHTML=`<button class="btn secondary full" onclick="exportApplicants('${j.id}')">Download applicants (CSV)</button><div id="applicantList">Loading applications…</div>`;area.onclick=async e=>{const b=e.target.closest('[data-save]');if(!b)return;const sel=b.parentElement.querySelector('select');b.disabled=true;const {error}=await api.supabase.from('applications').update({status:sel.value}).eq('id',b.dataset.save);b.disabled=false;if(error)return toast(error.message);if(j.kind==='competition'){const wid=sel.value==='accepted'?b.dataset.talent:(j.winner_id===b.dataset.talent?null:undefined);if(wid!==undefined){await api.supabase.from('opportunities').update({winner_id:wid}).eq('id',j.id).eq('business_id',me.id);j.winner_id=wid}}toast('Status updated. The talent will see it on their Profile.')};
+const {data,error}=await api.supabase.from('applications').select('id, status, message, created_at, talent_id, profiles:talent_id(display_name, city)').eq('opportunity_id',id).order('created_at',{ascending:false});
+area.querySelector('#applicantList').innerHTML=error?`<div class="panel">${esc(error.message)}</div>`:data.map(a=>`<div class="panel"><h3>${esc(a.profiles?.display_name||'Applicant')}</h3><div class="muted">${esc(a.profiles?.city||'')}</div><p>${esc(a.message||'')}</p><button class="btn secondary" onclick="msgUser('${a.talent_id}')">Message</button><div class="row"><div class="field"><select>${['submitted','reviewing','shortlisted','declined','accepted'].map(v=>`<option value="${v}" ${a.status===v?'selected':''}>${j.kind==='competition'?({submitted:'Entered',reviewing:'Reviewing',shortlisted:'Shortlisted',declined:'Not selected',accepted:'Winner'})[v]:({submitted:'Sent',reviewing:'Under review',shortlisted:'Shortlisted',declined:'Not selected',accepted:'Accepted'})[v]}</option>`).join('')}</select></div><button class="btn secondary" data-save="${esc(a.id)}" data-talent="${esc(a.talent_id)}">Save status</button></div></div>`).join('')||'<div class="empty">No applications yet.</div>';return}
+if(me.user_metadata.account_type==='business'){area.innerHTML='<div class="panel">Only Talent accounts can apply.</div>';return}
+if(j.deadline&&j.deadline<(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})()){area.innerHTML='<div class="panel">Applications for this opportunity have closed.</div>';return}
+area.innerHTML=`<button class="btn secondary full" onclick="msgUser('${j.business_id}')">Message ${esc(j.company)}</button>`+'<form class="panel"><div class="field"><label>Your message (experience, availability and how to contact you)</label><textarea name="message" required maxlength="1000" rows="6"></textarea></div><button class="btn full">Send application</button><p class="note">Only you and this business can read it.</p></form>';
+if(j.kind==='competition'){const bt=area.querySelector('form button');if(bt)bt.textContent='Enter competition'}const f=area.querySelector('form');f.onsubmit=async e=>{e.preventDefault();const btn=f.querySelector('button');btn.disabled=true;
+try{const {error}=await api.applyToOpportunity(id,new FormData(f).get('message'));if(error)throw error;area.innerHTML='<div class="panel">Application sent.</div>'}
+catch(err){toast(err.code==='23505'?'You have already applied for this.':err.message);btn.disabled=false}}};
+$('talentForm').onsubmit=async e=>{e.preventDefault();const f=e.target;
+if(!me){show('profile');return toast('Log in first, then save your talent profile.')}
+if(me.user_metadata.account_type==='business')return toast('Business accounts cannot create a talent profile.');
+const d=Object.fromEntries(new FormData(f));
+const {error}=await api.supabase.from('profiles').update({display_name:d.name,city:d.city,bio:d.bio,talent_categories:[d.category]}).eq('id',me.id).select().single();
+if(error)return toast(error.message);
+const photo=f.elements.photo.files[0];
+if(photo){if(!['image/jpeg','image/png','image/webp'].includes(photo.type)||photo.size>3*1024*1024)return toast('Photo must be a JPG, PNG or WebP under 3 MB.');
+const ext=photo.type==='image/png'?'png':photo.type==='image/webp'?'webp':'jpg';const path=`${me.id}/avatar-${Date.now()}.${ext}`;
+const {error:upErr}=await api.supabase.storage.from('talent-media').upload(path,photo,{upsert:false,contentType:photo.type});if(upErr)return toast(upErr.message);
+const url=api.supabase.storage.from('talent-media').getPublicUrl(path).data.publicUrl;
+const {error:avErr}=await api.supabase.from('profiles').update({avatar_url:url}).eq('id',me.id);if(avErr)return toast(avErr.message);}
+await api.supabase.auth.updateUser({data:{display_name:d.name}});f.reset();await loadTalent();show('home');toast('Your talent profile is saved.')};
+function setMode(v){isSignup=v;$('authTitle').textContent=v?'Create your account':'Log in';$('authBtn').textContent=v?'Sign up':'Log in';$('authSwitch').textContent=v?'I already have an account':'Create a new account';document.querySelectorAll('.signup').forEach(e=>{e.classList.toggle('hidden',!v);e.querySelector('input,select').disabled=!v});msg.textContent='';$('forgot').classList.toggle('hidden',v)}
+function showUser(user){me=user;$('appliedPanel').classList.toggle('hidden',!user||user.user_metadata.account_type==='business');if(user&&user.user_metadata.account_type!=='business')loadApplied();$('blockPanel').classList.toggle('hidden',!user);$('deletePanel').classList.toggle('hidden',!user);$('postsPanel').classList.toggle('hidden',!user||user.user_metadata.account_type!=='business');if(user&&user.user_metadata.account_type==='business'){loadPosts();checkNewApplicants()}if(user)loadBlocks();$('adminPanel').classList.add('hidden');if(user)checkAdmin();$('mediaPanel').classList.toggle('hidden',!user||user.user_metadata.account_type==='business');if(user)loadMyMedia();window.meId=user?.id;$('inbox').classList.toggle('hidden',!user);if(user)loadInbox();const name=user?(user.user_metadata.display_name||user.email):'Guest member';$('profileName').textContent=name;$('startPanel').classList.toggle('hidden',!user||user.user_metadata.account_type==='business');if(user&&user.user_metadata.account_type!=='business')loadChecklist();$('picPanel').classList.toggle('hidden',!user);$('followPanel').classList.toggle('hidden',!user);$('badgePanel').classList.toggle('hidden',!user);$('savedPanel').classList.toggle('hidden',!user);$('notifPanel').classList.toggle('hidden',!user);$('availPanel').classList.toggle('hidden',!user||user.user_metadata.account_type==='business');if(user&&user.user_metadata.account_type!=='business')loadMyAvail();if(user)loadFollowList();if(user){loadPicPanel();loadMyAvatar()}$('profileIntro').textContent=user?(user.user_metadata.account_type==='business'?'Your business, your opportunities, in one place.':'Your talent journey in one place.'):'Sign up or log in to get started.';$('profileRole').textContent=user?(user.user_metadata.account_type==='business'?'Business account':'Talent account'):'Community member';$('headAvatar').textContent=user?name[0].toUpperCase():'V';form.classList.toggle('hidden',!!user);$('logout').classList.toggle('hidden',!user)}
+$('authSwitch').onclick=()=>setMode(!isSignup);
+$('showPw').onchange=e=>{form.elements.password.type=e.target.checked?'text':'password'};
+$('dchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;activeCat=b.dataset.cat;render()};
+form.onsubmit=async e=>{e.preventDefault();if(!api){msg.textContent='Not connected yet. Check your internet and config.js, then refresh.';return}
+const d=Object.fromEntries(new FormData(form));$('authBtn').disabled=true;msg.textContent='Please wait…';
+try{const {data,error}=isSignup?await api.signUp(d):await api.signIn(d.email,d.password);if(error)throw error;form.reset();msg.textContent=data.session?'':'Check your email for a confirmation link, then log in here.'}
+catch(err){msg.textContent=err.message}
+$('authBtn').disabled=false};
+$('logout').onclick=async()=>{await api.signOut();setMode(false)};
+const recovering=location.hash.includes('type=recovery');
+$('forgot').onclick=async()=>{const email=form.elements.email.value.trim();if(!email){msg.textContent='Type your email above first.';return}
+const {error}=await api.supabase.auth.resetPasswordForEmail(email);msg.textContent=error?error.message:'If that email has an account, a reset link is on its way.'};
+$('newPass').onsubmit=async e=>{e.preventDefault();const {error}=await api.supabase.auth.updateUser({password:e.target.elements.password.value});if(error)return toast(error.message);e.target.reset();e.target.classList.add('hidden');toast('Password changed.')};
+try{api=await import('./supabase-client.js');if(recovering){$('newPass').classList.remove('hidden');show('profile')}api.supabase.auth.onAuthStateChange((_,session)=>{showUser(session?.user);setTimeout(()=>{loadTalent();loadJobs()},0)})}
+catch(err){msg.textContent='Could not connect: '+err.message}
+</script></body></html>
